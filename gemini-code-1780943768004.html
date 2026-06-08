@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Task Pulse Lite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>⚡ Task Pulse <span class="lite-tag">Lite</span></h1>
+            <p>Keep your day moving forward</p>
+        </header>
+
+        <form id="task-form">
+            <input type="text" id="task-input" placeholder="Add a new vibrant task..." required maxlength="80">
+            <button type="submit" aria-label="Add Task">➕</button>
+        </form>
+
+        <div class="filter-tabs">
+            <button class="filter-btn active" data-filter="all">🌐 All</button>
+            <button class="filter-btn" data-filter="active">🏃 Active</button>
+            <button class="filter-btn" data-filter="completed">✅ Done</button>
+        </div>
+
+        <ul id="task-list"></ul>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
